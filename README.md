@@ -25,13 +25,25 @@ El propósito de esta placa es facilitar la conexión y adquisición de datos de
 **Alejandro Rebolledo**  
 * Correo electrónico: [arebolledo@udd.cl](mailto:arebolledo@udd.cl)
 
-## Descargo de Responsabilidad / Disclaimer
 
-Este proyecto y todo el material incluido (código, esquemáticos, diseños de placa PCB y cualquier otra documentación) se proporcionan **"tal cual" ("as is")**, sin garantías de ningún tipo, ya sean expresas o implícitas. Esto incluye, pero no se limita a, las garantías de comerciabilidad, idoneidad para un propósito particular y no infracción. 
+## Licenciamiento propuesto — en revisión
 
-El código se ofrece y el usuario utiliza estos diseños o fabricaciones derivadas enteramente **bajo su propio riesgo**. El autor no se hace responsable por ningún daño directo, indirecto, incidental, especial, ejemplar o consecuente (incluyendo la pérdida de datos, daños a equipos u otros daños) que surjan de alguna forma del uso de este proyecto. Asegúrese de revisar minuciosamente y validar los componentes, valores, polaridades y esquemáticos antes de la manufactura o su puesta en marcha.
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
 
-## Licencia
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
 
-Este proyecto se distribuye bajo la licencia **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. 
-Puede consultar el texto completo de la licencia en el archivo [LICENSE](LICENSE) incluido en este repositorio o visitar [Creative Commons CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
